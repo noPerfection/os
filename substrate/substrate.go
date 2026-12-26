@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/ahmetson/mushroom"
+	"github.com/ara-foundation/mushroom"
 )
 
 type Substrate struct {

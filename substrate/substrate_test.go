@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/ahmetson/mushroom"
+	"github.com/ara-foundation/mushroom"
 )
 
 func TestSubstrateImplementsMushroomSubstrate(t *testing.T) {

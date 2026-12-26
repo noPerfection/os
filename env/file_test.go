@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/noPerfection/os/path"
+	"github.com/ara-foundation/os/path"
 	"github.com/stretchr/testify/require"
 	"github.com/stretchr/testify/suite"
 )

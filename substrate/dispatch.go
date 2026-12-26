@@ -5,12 +5,12 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/ahmetson/mushroom"
-	"github.com/noPerfection/os/arg"
-	"github.com/noPerfection/os/env"
-	osnet "github.com/noPerfection/os/net"
-	"github.com/noPerfection/os/path"
-	"github.com/noPerfection/os/process"
+	"github.com/ara-foundation/mushroom"
+	"github.com/ara-foundation/os/arg"
+	"github.com/ara-foundation/os/env"
+	osnet "github.com/ara-foundation/os/net"
+	"github.com/ara-foundation/os/path"
+	"github.com/ara-foundation/os/process"
 )
 
 var registeredModules = map[string]struct{}{

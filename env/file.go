@@ -4,9 +4,9 @@ package env
 import (
 	"fmt"
 
+	"github.com/ara-foundation/os/arg"
+	"github.com/ara-foundation/os/path"
 	"github.com/joho/godotenv"
-	"github.com/noPerfection/os/arg"
-	"github.com/noPerfection/os/path"
 )
 
 // KeyValue is implemented by types that can be written as .env key/value pairs.

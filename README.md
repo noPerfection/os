@@ -1,12 +1,8 @@
 # OS abstraction library for Go
 
-> License? **Public Domain**
-
 The operating system functionality is categorized by packages: `path`, `arg`, `env`, `process` and `net`.
 
-This is abstracting the device where your app is running. Its used by `noPerfection` framework, so apps can talk to OS context from any device.
-
-Contributions are welcome, fork and add your functions. Use [CascadeFund](https://cascadefund.org/) for discovery of your changes along with this module for users.
+This is abstracting the device where your app is running. Its used by [Pilki](https://github.com/ara-foundation/pilki) framework, so apps can talk to OS context from any device.
 
 It also comes with the`mushrom` substrate, so you can call this operating system functions remotely using URLs. For example
 
@@ -49,7 +45,7 @@ In short, this library is a thin **OS/platform utility layer** for SDS applicati
 
 ## Dependencies
 
-- [github.com/ahmetson/mushroom](https://github.com/ahmetson/mushroom) — Mushroom URL substrate (`substrate` package)
+- [github.com/ara-foundation/mushroom](https://github.com/ara-foundation/mushroom) — Mushroom URL substrate (`substrate` package)
 - [github.com/joho/godotenv](https://github.com/joho/godotenv) — `.env` file loading and writing
 - [github.com/phayes/freeport](https://github.com/phayes/freeport) — free port allocation
 - [github.com/cakturk/go-netstat](https://github.com/cakturk/go-netstat) — TCP socket / process lookup
@@ -69,7 +65,7 @@ GOFLAGS=-modfile=go.local.mod go test ./...
 
 ## Mushroom Substrate
 
-This library also exposes a [Mushroom](https://github.com/ahmetson/mushroom) substrate so OS helpers can be resolved through Mushroom URLs instead of direct Go imports. Check mushroom link to know more about it. **Mushroom is optional**.
+This library also exposes a [Mushroom](https://github.com/ara-foundation/mushroom) substrate so OS helpers can be resolved through Mushroom URLs instead of direct Go imports. Check mushroom link to know more about it. **Mushroom is optional**.
 
 Substrate URL: `pkg:os/$#$`, any url that satisfies it will be implemented using this substrate.
 
@@ -92,7 +88,7 @@ Good to use it for reading environment variables, to link the environment variab
 ### Quick start
 
 ```go
-import "github.com/noPerfection/os/substrate"
+import "github.com/ara-foundation/os/substrate"
 
 mycelium, err := substrate.Root("pkg:os/path")
 if err != nil {

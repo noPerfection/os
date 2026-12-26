@@ -1,9 +1,9 @@
-module github.com/noPerfection/os
+module github.com/ara-foundation/os
 
 go 1.22
 
 require (
-	github.com/ahmetson/mushroom v1.0.0
+	github.com/ara-foundation/mushroom v1.0.1
 	github.com/cakturk/go-netstat v0.0.0-20200220111822-e5b49efee7a5
 	github.com/joho/godotenv v1.4.0
 	github.com/phayes/freeport v0.0.0-20220201140144-74d24b5ae9f5
